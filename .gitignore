@@ -1,0 +1,6 @@
+.idea/
+/example.db
+/sqlite.db
+config.py
+__pycache__
+.venv
